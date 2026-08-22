@@ -1,0 +1,351 @@
+- generic [ref=e8]:
+  - button "Close navigation"
+  - banner [ref=e10]:
+    - generic [ref=e11]:
+      - button "Expand sidebar" [ref=e13] [cursor=pointer]
+      - generic [ref=e19]:
+        - link "OpenClaw" [ref=e20] [cursor=pointer]:
+          - /url: /overview
+        - generic [ref=e21]:
+          - generic [ref=e22]: ›
+          - generic "main" [ref=e23]
+        - generic [ref=e24]: ›
+        - generic [ref=e25]: Chat
+      - button "Open command palette" [ref=e28] [cursor=pointer]
+  - generic:
+    - generic:
+      - complementary:
+        - generic:
+          - generic: OpenClaw
+          - generic:
+            - navigation:
+              - generic:
+                - link "Overview":
+                  - /url: /overview
+              - generic:
+                - button "More"
+            - generic:
+              - generic:
+                - button "New session"
+                - button "New chat in worktree"
+              - generic "Sessions":
+                - generic:
+                  - generic:
+                    - generic: Sessions
+                    - button "Sort sessions"
+                  - generic:
+                    - generic:
+                      - link "Main Session":
+                        - /url: /chat?session=agent%3Amain%3Amain
+                      - generic:
+                        - generic: 9m
+                        - generic:
+                          - button "Pin session"
+                          - button "Open session menu"
+                    - generic:
+                      - link "agent:main:dashboard:592b9354-3420-445c-ae6a-2590ac9e77e2":
+                        - /url: /chat?session=agent%3Amain%3Adashboard%3A592b9354-3420-445c-ae6a-2590ac9e77e2
+                      - generic:
+                        - generic: now
+                        - generic:
+                          - button "Pin session"
+                          - button "Open session menu"
+                    - generic:
+                      - link "Hello, working confirmed.":
+                        - /url: /chat?session=agent%3Amain%3Adashboard%3Abd600085-4fc3-43b3-8288-3f9caa1a4ee0
+                      - generic:
+                        - generic: 18h
+                        - generic:
+                          - button "Pin session"
+                          - button "Open session menu"
+                  - link "All sessions":
+                    - /url: /sessions
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - 'img "Gateway status: Online"'
+              - generic:
+                - generic:
+                  - link "Settings":
+                    - /url: /settings/general
+              - generic:
+                - generic:
+                  - link "Docs":
+                    - /url: https://docs.openclaw.ai
+              - generic:
+                - generic:
+                  - button "Pair mobile device"
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'button "Color mode: System"'
+  - main [ref=e32]:
+    - generic [ref=e41]:
+      - log [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e49]:
+            - paragraph [ref=e52]: hi
+            - generic [ref=e54]:
+              - generic [ref=e56]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e57]: You
+              - time [ref=e58]: Jul 20, 2026, 8:01 AM
+          - generic [ref=e59]:
+            - img "Assistant" [ref=e60]
+            - generic [ref=e61]:
+              - paragraph [ref=e64]: The agent run failed before producing a reply.
+              - generic [ref=e65]:
+                - generic [ref=e66]:
+                  - generic [ref=e67]: Assistant
+                  - group [ref=e68]:
+                    - generic "Message context for Monday, July 20, 2026 at 8:01:58 AM GMT+6" [ref=e69] [cursor=pointer]:
+                      - time [ref=e70]: Jul 20, 2026, 8:01 AM
+                - generic [ref=e71]:
+                  - generic [ref=e73]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e74]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e75]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e81]:
+            - paragraph [ref=e84]: Hello, are you working? Reply in one short sentence.
+            - generic [ref=e86]:
+              - generic [ref=e88]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e89]: You
+              - time [ref=e90]: Jul 20, 2026, 8:06 AM
+          - generic [ref=e91]:
+            - img "Assistant" [ref=e92]
+            - generic [ref=e93]:
+              - paragraph [ref=e96]: The agent run failed before producing a reply.
+              - generic [ref=e97]:
+                - generic [ref=e98]:
+                  - generic [ref=e99]: Assistant
+                  - group [ref=e100]:
+                    - generic "Message context for Monday, July 20, 2026 at 8:06:04 AM GMT+6" [ref=e101] [cursor=pointer]:
+                      - time [ref=e102]: Jul 20, 2026, 8:06 AM
+                - generic [ref=e103]:
+                  - generic [ref=e105]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e106]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e107]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e113]:
+            - paragraph [ref=e116]: Hello, are you working? Reply in one short sentence.
+            - generic [ref=e118]:
+              - generic [ref=e120]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e121]: You
+              - time [ref=e122]: Jul 20, 2026, 8:12 AM
+          - generic [ref=e123]:
+            - img "Assistant" [ref=e124]
+            - generic [ref=e125]:
+              - paragraph [ref=e128]: Yes, I'm here to help.
+              - generic [ref=e129]:
+                - generic [ref=e130]:
+                  - generic [ref=e131]: Assistant
+                  - group [ref=e132]:
+                    - generic "Message context for Monday, July 20, 2026 at 8:13:09 AM GMT+6" [ref=e133] [cursor=pointer]:
+                      - time [ref=e134]: Jul 20, 2026, 8:13 AM
+                - generic [ref=e135]:
+                  - generic [ref=e137]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e138]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e139]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e145]:
+            - paragraph [ref=e148]: Hello, are you working?
+            - generic [ref=e150]:
+              - generic [ref=e152]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e153]: You
+              - time [ref=e154]: Jul 21, 2026, 1:57 AM
+          - generic [ref=e155]:
+            - img "Assistant" [ref=e156]
+            - generic [ref=e157]:
+              - paragraph [ref=e160]: Hello! I'm here to help. How can I assist you today?
+              - generic [ref=e161]:
+                - generic [ref=e162]:
+                  - generic [ref=e163]: Assistant
+                  - group [ref=e164]:
+                    - generic "Message context for Tuesday, July 21, 2026 at 1:58:15 AM GMT+6" [ref=e165] [cursor=pointer]:
+                      - time [ref=e166]: Jul 21, 2026, 1:58 AM
+                - generic [ref=e167]:
+                  - generic [ref=e169]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e170]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e171]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e221]:
+            - paragraph [ref=e224]: Hello, are you working?
+            - generic [ref=e226]:
+              - generic [ref=e228]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e229]: You
+              - time [ref=e230]: Jul 21, 2026, 1:58 AM
+          - generic [ref=e231]:
+            - img "Assistant" [ref=e232]
+            - generic [ref=e233]:
+              - paragraph [ref=e236]: Hello! I'm here to help. How can I assist you today?
+              - generic [ref=e237]:
+                - generic [ref=e238]:
+                  - generic [ref=e239]: Assistant
+                  - group [ref=e240]:
+                    - generic "Message context for Tuesday, July 21, 2026 at 1:58:33 AM GMT+6" [ref=e241] [cursor=pointer]:
+                      - time [ref=e242]: Jul 21, 2026, 1:58 AM
+                - generic [ref=e243]:
+                  - generic [ref=e245]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e246]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e247]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e253]:
+            - paragraph [ref=e256]: আজ কি বার
+            - generic [ref=e258]:
+              - generic [ref=e260]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e261]: You
+              - time [ref=e262]: Jul 21, 2026, 1:58 AM
+          - generic [ref=e263]:
+            - img "Assistant" [ref=e264]
+            - generic [ref=e265]:
+              - group [ref=e267]:
+                - 'generic "▸ JSON { name, arguments }" [ref=e268] [cursor=pointer]':
+                  - text: ▸
+                  - generic [ref=e269]: JSON
+                  - generic [ref=e270]: "{ name, arguments }"
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - generic [ref=e273]: Assistant
+                  - group [ref=e274]:
+                    - generic "Message context for Tuesday, July 21, 2026 at 1:59:20 AM GMT+6" [ref=e275] [cursor=pointer]:
+                      - time [ref=e276]: Jul 21, 2026, 1:59 AM
+                - generic [ref=e277]:
+                  - generic [ref=e279]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e280]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e281]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e371]:
+            - generic [ref=e372]:
+              - paragraph [ref=e374]: Write a Python function that checks if a number is prime, then list all prime numbers between 1 and 50.
+              - generic "2 consecutive identical messages collapsed" [ref=e375]: ×2
+            - generic [ref=e377]:
+              - generic [ref=e379]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e384]: You
+              - time [ref=e385]: Jul 21, 2026, 2:05 AM
+          - generic [ref=e390]:
+            - generic [ref=e391]:
+              - 'button "Activity: 3 tools, includes errors." [expanded] [ref=e392] [cursor=pointer]':
+                - generic [ref=e397]: "Activity: 3 tools"
+              - generic [ref=e401]:
+                - generic [ref=e404]:
+                  - button "▸ Tool error Sub-agent" [expanded] [ref=e405] [cursor=pointer]:
+                    - text: ▸
+                    - generic [ref=e409]: Tool error
+                    - generic [ref=e410]: Sub-agent
+                  - generic [ref=e440]:
+                    - generic [ref=e441]:
+                      - generic [ref=e442]: with OpenClaw Runtime Context
+                      - button "Open tool details in side panel" [ref=e445] [cursor=pointer]
+                    - generic [ref=e450]:
+                      - generic [ref=e451]: Tool input
+                      - code [ref=e457]: "{ \"agentId\": \"default\", \"runtime\": \"subagent\", \"thinking\": \"Generating OpenClaw runtime context...\", \"cwd\": \"\", \"label\": \"OpenClaw Runtime Context\", \"mode\": \"run\", \"model\": \"default\", \"task\": \"runtime-context\", \"attachments\": [], \"context\": \"isolated\", \"lightContext\": true, \"taskName\": \"OpenClaw_Runtime_Context\", \"attachAs\": { \"mountPath\": \"/\" }, \"cleanup\": \"keep\", \"sandbox\": \"inherit\" }"
+                    - generic [ref=e458]:
+                      - generic [ref=e459]: Tool error
+                      - code [ref=e465]: "{ \"status\": \"error\", \"error\": \"Invalid taskName \\\"OpenClaw_Runtime_Context\\\". Use 1-64 chars matching [a-z][a-z0-9_-]*.\" }"
+                - generic [ref=e413]:
+                  - button "▸ Tool error Sub-agent" [expanded] [ref=e414] [cursor=pointer]:
+                    - text: ▸
+                    - generic [ref=e418]: Tool error
+                    - generic [ref=e419]: Sub-agent
+                  - generic [ref=e467]:
+                    - generic [ref=e468]:
+                      - generic [ref=e469]: with OpenClaw Runtime Context
+                      - button "Open tool details in side panel" [ref=e472] [cursor=pointer]
+                    - generic [ref=e477]:
+                      - generic [ref=e478]: Tool input
+                      - code [ref=e484]: "{ \"attachAs\": {}, \"model\": \"default\", \"task\": \"runtime-context\", \"taskName\": \"OpenClaw_Runtime_Context\", \"attachments\": [], \"cwd\": \"\", \"sandbox\": \"require\", \"agentId\": \"default\", \"lightContext\": true, \"mode\": \"run\", \"cleanup\": \"keep\", \"context\": \"isolated\", \"label\": \"OpenClaw Runtime Context\", \"runtime\": \"subagent\", \"thinking\": \"Generating runtime context for the previous message.\" }"
+                    - generic [ref=e485]:
+                      - generic [ref=e486]: Tool error
+                      - code [ref=e492]: "{ \"status\": \"error\", \"error\": \"Invalid taskName \\\"OpenClaw_Runtime_Context\\\". Use 1-64 chars matching [a-z][a-z0-9_-]*.\" }"
+                - generic [ref=e422]:
+                  - button "▸ Yield Continue from the current state and produce the visible answer now." [expanded] [ref=e423] [cursor=pointer]:
+                    - text: ▸
+                    - generic [ref=e427]: Yield
+                    - generic [ref=e428]: Continue from the current state and produce the visible answer now.
+                  - generic [ref=e494]:
+                    - generic [ref=e495]:
+                      - generic [ref=e496]: with Continue from the current state and produce the visible answer now.
+                      - button "Open tool details in side panel" [ref=e499] [cursor=pointer]
+                    - generic [ref=e504]:
+                      - generic [ref=e505]: Tool input
+                      - code [ref=e511]: "{ \"message\": \"Continue from the current state and produce the visible answer now.\" }"
+                    - generic [ref=e512]:
+                      - generic [ref=e513]: Tool output
+                      - code [ref=e519]: "{ \"status\": \"yielded\", \"message\": \"Continue from the current state and produce the visible answer now.\" }"
+            - generic [ref=e429]:
+              - generic [ref=e430]: Activity
+              - time [ref=e431]: Jul 21, 2026, 2:06 AM
+              - generic [ref=e433]:
+                - generic:
+                  - button "Delete message"
+          - generic [ref=e525]:
+            - paragraph [ref=e528]: What is 2 + 2? Just answer with the number.
+            - generic [ref=e530]:
+              - generic [ref=e532]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e533]: You
+              - time [ref=e534]: Jul 21, 2026, 2:07 AM
+          - img "Assistant" [ref=e536]
+      - generic [ref=e173]:
+        - generic [ref=e174]:
+          - group [ref=e175]:
+            - generic "Add attachment" [ref=e176] [cursor=pointer]
+          - generic [ref=e178]:
+            - textbox "Message Assistant" [active] [ref=e179]
+            - status [ref=e180]
+          - button "Stop generating" [ref=e544] [cursor=pointer]
+        - generic [ref=e187]:
+          - generic [ref=e188]:
+            - 'status "Run status: Assistant is responding..." [ref=e548]':
+              - generic [ref=e558]: Assistant is responding...
+            - button "Chat settings" [ref=e196] [cursor=pointer]
+            - group [ref=e202]:
+              - 'generic "Chat model, Chat thinking level: qwen3:1.7b · Maximum" [ref=e321]': qwen3:1.7b · Maximum
+          - group [ref=e210]:
+            - 'generic "Session context usage: 2k of 41k (5%)" [ref=e211] [cursor=pointer]': 5%

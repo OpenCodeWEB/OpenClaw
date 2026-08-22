@@ -1,0 +1,26 @@
+- generic [ref=e6]:
+  - generic [ref=e7]:
+    - img "OpenClaw" [ref=e8]
+    - generic [ref=e9]: OpenClaw
+    - generic [ref=e10]: Gateway Dashboard
+  - generic [ref=e11]:
+    - generic [ref=e12]:
+      - generic [ref=e13]: WebSocket URL
+      - textbox "WebSocket URL" [ref=e14]:
+        - /placeholder: ws://127.0.0.1:18789
+        - text: ws://localhost:18789
+    - generic [ref=e15]:
+      - generic [ref=e16]: Gateway Token
+      - generic [ref=e17]:
+        - textbox "Gateway Token Toggle token visibility" [ref=e18]:
+          - /placeholder: OPENCLAW_GATEWAY_TOKEN (optional)
+        - button "Toggle token visibility" [ref=e20] [cursor=pointer]
+    - generic [ref=e26]:
+      - generic [ref=e27]: Password (not stored)
+      - generic [ref=e28]:
+        - textbox "Password (not stored) Toggle password visibility" [ref=e29]:
+          - /placeholder: optional
+        - button "Toggle password visibility" [ref=e31] [cursor=pointer]
+    - button "Connect" [ref=e37] [cursor=pointer]
+  - group [ref=e38]:
+    - generic "How to connect" [ref=e39] [cursor=pointer]

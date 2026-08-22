@@ -1,0 +1,130 @@
+- generic [ref=e53]:
+  - button "Close navigation"
+  - banner [ref=e55]:
+    - generic [ref=e56]:
+      - button "Expand sidebar" [ref=e58] [cursor=pointer]
+      - generic [ref=e64]:
+        - link "OpenClaw" [ref=e65] [cursor=pointer]:
+          - /url: /overview
+        - generic [ref=e66]:
+          - generic [ref=e67]: ›
+          - generic "main" [ref=e68]
+        - generic [ref=e69]: ›
+        - generic [ref=e70]: Chat
+      - button "Open command palette" [ref=e73] [cursor=pointer]
+  - generic:
+    - generic:
+      - complementary:
+        - generic:
+          - generic: OpenClaw
+          - generic:
+            - navigation:
+              - generic:
+                - link "Overview":
+                  - /url: /overview
+              - generic:
+                - button "More"
+            - generic:
+              - generic:
+                - button "New session"
+                - button "New chat in worktree"
+              - generic "Sessions":
+                - generic:
+                  - generic:
+                    - generic: Sessions
+                    - button "Sort sessions"
+                  - generic:
+                    - generic:
+                      - link "agent:main:dashboard:592b9354-3420-445c-ae6a-2590ac9e77e2":
+                        - /url: /chat?session=agent%3Amain%3Adashboard%3A592b9354-3420-445c-ae6a-2590ac9e77e2
+                      - generic:
+                        - generic: 4m
+                        - generic:
+                          - button "Pin session"
+                          - button "Open session menu"
+                    - generic:
+                      - link "Main Session":
+                        - /url: /chat?session=agent%3Amain%3Amain
+                      - generic:
+                        - generic: 8m
+                        - generic:
+                          - button "Pin session"
+                          - button "Open session menu"
+                  - link "All sessions":
+                    - /url: /sessions
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - 'img "Gateway status: Online"'
+              - generic:
+                - generic:
+                  - link "Settings":
+                    - /url: /settings/general
+              - generic:
+                - generic:
+                  - link "Docs":
+                    - /url: https://docs.openclaw.ai
+              - generic:
+                - generic:
+                  - button "Pair mobile device"
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - 'button "Color mode: System"'
+  - main [ref=e77]:
+    - generic [ref=e86]:
+      - log [ref=e87]:
+        - generic [ref=e88]:
+          - generic [ref=e94]:
+            - paragraph [ref=e97]: hi
+            - generic [ref=e99]:
+              - generic [ref=e101]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e102]: You
+              - time [ref=e103]: Jul 20, 2026, 8:01 AM
+          - generic [ref=e104]:
+            - img "Assistant" [ref=e105]
+            - generic [ref=e106]:
+              - paragraph [ref=e109]: The agent run failed before producing a reply.
+              - generic [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: Assistant
+                  - group [ref=e113]:
+                    - generic "Message context for Monday, July 20, 2026 at 8:01:58 AM GMT+6" [ref=e114] [cursor=pointer]:
+                      - time [ref=e115]: Jul 20, 2026, 8:01 AM
+                - generic [ref=e116]:
+                  - generic [ref=e118]:
+                    - generic:
+                      - button "Delete message"
+                  - generic [ref=e119]:
+                    - generic:
+                      - button "Open in canvas"
+                  - generic [ref=e120]:
+                    - generic:
+                      - button "Copy as markdown"
+          - generic [ref=e157]:
+            - paragraph [ref=e160]: Hello, are you working? Reply in one short sentence.
+            - generic [ref=e162]:
+              - generic [ref=e164]:
+                - generic:
+                  - button "Delete message"
+              - generic [ref=e165]: You
+              - time [ref=e166]: Jul 20, 2026, 8:06 AM
+          - img "Assistant" [ref=e168]
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - group [ref=e124]:
+            - generic "Add attachment" [ref=e125] [cursor=pointer]
+          - generic [ref=e127]:
+            - textbox "Message Assistant" [active] [ref=e128]
+            - status [ref=e129]
+          - button "Stop generating" [ref=e176] [cursor=pointer]
+        - generic [ref=e137]:
+          - 'status "Run status: Assistant is responding..." [ref=e180]':
+            - generic [ref=e190]: Assistant is responding...
+          - button "Chat settings" [ref=e140] [cursor=pointer]
+          - group [ref=e146]:
+            - 'generic "Chat model, Chat thinking level: gemma4 · Off" [ref=e147]': gemma4 · Off
